@@ -1,0 +1,11 @@
+{
+  "music_folders": [
+    "D:/Music"
+  ],
+  "download_dir": "D:/Music/download",
+  "current_provider": "lx_feichangdao",
+  "volume": 0.25,
+  "play_mode": "list_loop",
+  "quality": "320k",
+  "plugin_update_url": ""
+}

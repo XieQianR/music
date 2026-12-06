@@ -1,0 +1,30 @@
+{
+  "id": "radio_diy",
+  "name": "网络电台（自定义示例）",
+  "version": "1.0.0",
+  "description": "radio-browser.info 公开接口：搜索电台并直接播放流地址",
+  "supports": [
+    "search",
+    "stream"
+  ],
+  "headers": {
+    "User-Agent": "MusicDesk/1.0"
+  },
+  "search": {
+    "url": "https://de1.api.radio-browser.info/json/stations/search?name={kw}&limit={limit}&hidebroken=true&order=clickcount&reverse=true",
+    "method": "GET",
+    "list_path": "",
+    "duration_unit": "s",
+    "map": {
+      "id": "stationuuid",
+      "title": "name",
+      "artist": "country",
+      "album": "tags",
+      "cover": "favicon",
+      "url": "url_resolved"
+    }
+  },
+  "stream": {
+    "check": false
+  }
+}
